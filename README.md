@@ -51,4 +51,3 @@ Run `npm run build`. Before launch, configure the same environment variables in 
 - Live Gemini and Supabase flows need valid project credentials and were not end-to-end tested as part of the local production build.
 - Apply database migrations before using the new assessment draft and practical-activity fields.
 - Add rate limits, usage budgets, privacy/parental-consent workflows, monitoring, and a security review before a public launch for children.
-
